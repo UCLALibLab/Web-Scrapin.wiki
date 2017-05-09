@@ -2,11 +2,14 @@
 General things to look for
 
 Good scrapable examples (Pete):
+
 Entirely static, tabular
 http://mcd.iosphe.re/ -- Manga Covers Database (has an API)
+
 Grey examples (Albert):
 Could grab data elsewhere
-https://data.lacounty.gov/browse?category=Health&utf8=%E2%9C%93 - 
+https://data.lacounty.gov/browse?category=Health&utf8=%E2%9C%93
+
 Bad scrapable examples (Pete)
 http://ctext.org/ -- will block your IP address indefinitely if you read too quickly
 
