@@ -1,5 +1,6 @@
 ## Identifying appropriate websites (20 - 25 minutes)
 General things to look for
+
 Good scrapable examples (Pete):
 Entirely static, tabular
 http://mcd.iosphe.re/ -- Manga Covers Database (has an API)
@@ -23,9 +24,11 @@ Importing
 Organization
 Code
 File Structure
+
 Code show-and tell from Albert and Pete
 UCLA Scraper
 Manga Scraper
+
 ## Python Cookbook Recipes UCLA (15 minutes)
 Pete’s Recipes
 Albert’s Recipes
@@ -36,4 +39,5 @@ R - Pete
 Excel - Albert
 Google sheets - Albert
 Database - Pete
+
 ## Advanced Python with Pete (15 minutes) + Free workshop time
